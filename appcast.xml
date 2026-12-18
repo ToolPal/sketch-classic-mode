@@ -5,7 +5,7 @@
   <channel>
     <item>
       <enclosure url="https://github.com/ToolPal/sketch-classic-mode/releases/download/v1.0.0/ClassicMode.sketchplugin.zip"
-                 sparkle:version="1.0.1"/>
+                 sparkle:version="1.0.0"/>
     </item>
   </channel>
 </rss>
