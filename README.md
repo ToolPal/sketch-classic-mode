@@ -27,8 +27,8 @@ All modules are **enabled by default** and can be toggled independently under **
 ## Modules
 
 ### Classic Paste
-* **`⌘V` Paste**: Pastes as a sibling directly above the currently selected layer (including Frames, Graphics, and Groups). When a top-level Artboard/Frame on the Page is selected, pastes inside it, consistent with Sketch v100 behavior.
-* **`⇧⌘V` Paste Inside**: Pastes at the top inside the selected container (Frame / Graphic / Group).
+* **`⌘V` Paste**: Pastes as a sibling directly above the currently selected layer (including Sections, Frames, Graphics, and Groups). When a top-level container on the Page is selected, pastes inside it, consistent with Sketch v100 behavior.
+* **`⇧⌘V` Paste Inside**: Pastes at the top inside the selected container (Section / Frame / Graphic / Group).
 * **Viewport-aware placement**: When the copied source coordinates fall within the visible viewport, pastes in place; when outside the visible viewport, pastes at the center of the current viewport instead of forcibly jumping your canvas view and disrupting your workflow like newer Sketch versions do.
 * **Text field compatibility**: Automatically preserves native system paste while editing text layers, renaming layers, or entering values in the Inspector.
 
